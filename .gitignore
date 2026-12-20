@@ -1,0 +1,8 @@
+data/
+__pycache__/
+*.pyc
+.env
+airflow_home/
+.venv/
+extra/
+ADDIMLAR.md
